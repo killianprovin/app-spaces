@@ -1,0 +1,9 @@
+{
+  "name": "App Spaces",
+  "description": "MacOS-style window management: automatically moves maximized windows to dedicated workspaces and returns them back on restore.",
+  "uuid": "app-spaces@killianprovin.github.com",
+  "shell-version": [
+    "49"
+  ],
+  "url": "https://github.com/killianprovin/app-spaces"
+}
